@@ -8,7 +8,7 @@
 
 		<!-- ios use, this will give websites added to the home screen the favicon as the icon -->
 		<link rel="apple-touch-icon" sizes="128x128" href="/favicon.png">
-		
+
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<script src="hdr.js"> </script>
 		<title>harddrive</title>
@@ -62,8 +62,8 @@
 									  "/static/clau.jpg",
 									  "/static/view.jpg",
 									  "/static/shack2.jpg",
-									  "/static/villas.jpg",
-									  "/static/fantastic_light.jpg");
+									  "/static/fantastic_light.jpg",
+                                      "/static/oasis_59.jpg");
 
 				$banner_image_key = array_rand($banner_array, 1);
 
@@ -75,7 +75,7 @@
 			<h3>
 			</h3>
 			<ul style="list-style: none; padding-left: 20px;" class="listing">
-				<?php 
+				<?php
 				include 'render_board.php';
 				$boards = new BoardListingsRenderer("content");
 				$boards->populateBoards();
@@ -103,7 +103,6 @@
 								  "/static/crash.mp4",
 								  "/static/mendez.jpeg",
 								  "/static/delft.png",
-								  /* "/static/shine3.gif", */
 								  "/static/ween.jpg",
 								  "/static/ugly_boy.png",
 								  "/static/wejdas.jpg",
@@ -117,7 +116,27 @@
 								  "/static/wildebeest.png",
                                   "/static/itunes.png",
                                   "/static/john-pankow-richard-kind.webp",
-                                  "/static/chocolate.jpg");
+                                  "/static/chocolate.jpg",
+                                  "/static/odilon_redon.jpg",
+                                  "/static/SGI_O2-IMG_7208.jpg",
+                                  "/static/IMG_8862.webp",
+                                  "/static/Mastodon20.jpeg",
+                                  "/static/an65rstvlcu81.webp",
+                                  "/static/aim.webp",
+                                  "/static/bafkreiequtwza3umseotqv6ynh337gaaiqdfpxzcqgyn5alni64bvsfwhy.webp",
+                                  "/static/tumblr_e4bd3e07c4ed8e94681da363eedcf9ad_19b79813_2048.jpg",
+                                  "/static/Mastodon33.png",
+                                  "/static/noplace2.gif",
+                                  "/static/1657647664351.jpg",
+                                  "/static/jdbvAdINPPA-MQ.jpg",
+                                  "/static/4m16ko6rmsqg1.webp",
+                                  "/static/collage44_400x400.jpg",
+                                  "/static/catgunsmoney.png",
+                                  "/static/geohot-xiaomi.jpg",
+                                  "/static/Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+                                  "/static/marionettes13.jpg",
+                                  "/static/mit-seal.gif",
+                                  "/static/gloves.webp");
 
 			// reed warblers use the inclination of the magnetic field (magenta lines) to navigate to and find their breeding sites (yellow dots)
 
