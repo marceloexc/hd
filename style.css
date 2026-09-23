@@ -4,8 +4,33 @@
 	src: url("/static/happy-times.woff");
 }
 
+
+:root {
+	color-scheme: light dark;
+	--hd-background: white;
+	--hd-hover: bisque;
+	--hd-text: black;
+}
+
+@media(prefers-color-scheme: dark) {
+	:root {
+		--hd-background: #666;
+		--hd-hover: black;
+		--hd-text: white;
+	}
+
+	a:visited {
+		color:  #8cc3fe;
+	}
+
+	a {
+		color: var(--hd-text);
+		
+	}
+}
+
 body {
-	background-color: white;
+	background-color: var(--hd-background);
 	margin: 0;
 	padding: 0;
 	display: flex;
@@ -84,7 +109,7 @@ li {
 /* } */
 
 .listing a:hover{
-	background-color: bisque;
+	background-color: var(--hd-hover);
 }
 
 .clip {
