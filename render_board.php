@@ -66,9 +66,10 @@ class Board
 				return $date;
 			case BoardType::Naked:
 				$date = strtotime(date ("F d Y H:i:s.", filemtime($this->path)));
-				/* echo implode(',', $date); */
+			    /* echo implode(',', $date); */
 				return $date;
 		}
+        return 0;
 	}
 
 	public function getCleanPath(): string
