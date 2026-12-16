@@ -1,2 +1,3 @@
-content/
+/content/*
+!/content/.gitkeep
 .DS_Store
